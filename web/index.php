@@ -859,7 +859,7 @@ function batteryLabel($battery): string { return match (strtolower(trim((string)
             <?= $modoAgg === 'daily' ? 'Medie giornaliere con banda minimo–massimo' : 'Medie orarie' ?>
             (periodo di <?= number_format($spanGiorni, 1, ',', '') ?> giorni).
             <?php if ($climaOrigine !== null): ?>
-              Il riferimento tratteggiato è la media climatica settimanale<?= $climaDescr !== '' ? ' (' . htmlspecialchars($climaDescr) . ')' : '' ?>.
+              Il riferimento tratteggiato<br> è la media climatica settimanale<?= $climaDescr !== '' ? ' (' . htmlspecialchars($climaDescr) . ')' : '' ?>.
             <?php endif; ?>
           </p>
         <?php endif; ?>
